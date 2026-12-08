@@ -1,0 +1,7 @@
+df <- read.csv("iris.csv", sep = ";")
+mean(df[, "SepalLength"])
+median(df[, "SepalLength"])
+quantile(df$SepalLength, 0.43)
+min(df[, "SepalLength"])
+max(df[, "SepalLength"])
+sd(df$SepalLength)
