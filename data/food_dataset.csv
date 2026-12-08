@@ -1,0 +1,12 @@
+Ingredient,Sweetness,Crunchiness,FoodType
+Apple,10,9,Fruit
+Banana,10,1,Fruit
+Kiwi,5,4,Fruit
+Bacon,1,4,Protein
+Cheese,1,1,Protein
+Carrot,7,10,Vegetable
+Celery,3,10,Vegetable
+Pepper,5,5,Vegetable
+Zucchini,4,4,Vegetable
+Onion,5,3,Vegetable
+Tomato,6,4,Unknown

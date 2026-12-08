@@ -1,0 +1,801 @@
+A_MonthlyCharges,B_TenureMonths,C_TotalCharges,D_PaperlessBilling,E_ContractType,F_SupportCalls3m,G_InternetService,H_PaymentMethod,Outcome
+37.2,45,1501.58,No,Month-to-month,3,Fiber,Credit card,Stay
+48.38,56,2770.43,Yes,Month-to-month,0,Fiber,Credit card,Stay
+78.18,17,1537.87,No,Month-to-month,1,Fiber,Electronic check,Stay
+58.49,13,713.05,No,One year,0,None,Bank transfer,Stay
+71.56,53,3798.47,Yes,Month-to-month,1,None,Bank transfer,Stay
+65.39,37,2473.47,Yes,Month-to-month,1,Fiber,Credit card,Stay
+43.54,40,1844.09,Yes,Two year,2,DSL,Electronic check,LateChurn
+64.76,35,2275.1,Yes,Month-to-month,0,None,Credit card,Stay
+49.3,50,2522.09,Yes,Month-to-month,0,Fiber,Electronic check,LateChurn
+49.2,35,1671.34,Yes,Month-to-month,1,DSL,Electronic check,Stay
+56.75,49,2756.47,Yes,One year,0,DSL,Credit card,Stay
+27.53,37,1103.62,No,Month-to-month,2,Fiber,Electronic check,Stay
+76.46,3,250.29,Yes,One year,1,Fiber,Electronic check,Stay
+42.92,44,1713.34,No,Two year,1,Fiber,Electronic check,Stay
+73.0,5,364.82,Yes,Month-to-month,0,None,Mailed check,Stay
+57.45,44,2676.31,Yes,Month-to-month,1,Fiber,Electronic check,Stay
+82.58,5,406.56,Yes,One year,2,None,Electronic check,Stay
+43.12,69,3006.85,No,Month-to-month,2,Fiber,Electronic check,Stay
+49.39,17,669.07,Yes,Month-to-month,4,DSL,Credit card,LateChurn
+61.08,16,948.92,Yes,Two year,0,DSL,Bank transfer,Stay
+15.27,0,9.08,Yes,One year,1,None,Bank transfer,Stay
+69.9,10,709.7,Yes,Month-to-month,1,None,Credit card,Stay
+82.75,2,127.7,No,Two year,0,Fiber,Electronic check,EarlyChurn
+75.28,53,3962.8,Yes,One year,1,DSL,Credit card,Stay
+68.59,9,495.28,No,Month-to-month,0,Fiber,Bank transfer,Stay
+52.37,17,808.78,No,One year,0,DSL,Electronic check,Stay
+78.07,65,5043.33,No,One year,1,Fiber,Electronic check,Stay
+74.33,20,1526.74,No,Month-to-month,2,Fiber,Electronic check,Stay
+62.07,45,2791.35,Yes,Month-to-month,1,Fiber,Electronic check,Stay
+55.09,13,772.2,Yes,Month-to-month,2,DSL,Credit card,Stay
+48.49,28,1449.07,No,Two year,1,DSL,Bank transfer,Stay
+32.86,34,1076.93,Yes,One year,0,Fiber,Electronic check,Stay
+77.07,62,4737.44,Yes,Month-to-month,1,Fiber,Mailed check,LateChurn
+15.9,29,581.02,Yes,One year,1,Fiber,Credit card,Stay
+48.34,28,1274.33,Yes,Two year,2,DSL,Mailed check,Stay
+57.96,71,4011.5,No,Two year,0,Fiber,Credit card,Stay
+70.48,26,1772.37,Yes,Two year,0,Fiber,Electronic check,LateChurn
+86.71,49,4128.81,Yes,Month-to-month,2,None,Credit card,LateChurn
+72.88,68,4846.8,Yes,Month-to-month,0,Fiber,Electronic check,Stay
+49.75,42,1996.92,Yes,One year,2,DSL,Credit card,Stay
+68.11,53,3573.79,Yes,Month-to-month,2,Fiber,Bank transfer,Stay
+32.29,42,1400.99,No,Month-to-month,0,DSL,Credit card,Stay
+80.74,53,4266.45,Yes,Month-to-month,1,DSL,Credit card,Stay
+52.18,20,979.4,Yes,Month-to-month,0,Fiber,Credit card,Stay
+42.87,41,1910.04,Yes,Month-to-month,1,None,Credit card,Stay
+43.5,64,2754.12,Yes,Month-to-month,1,DSL,Mailed check,Stay
+53.9,13,736.79,Yes,One year,2,None,Electronic check,Stay
+47.93,8,421.33,Yes,Month-to-month,2,Fiber,Electronic check,Stay
+96.22,29,2765.6,Yes,Month-to-month,1,DSL,Electronic check,Stay
+42.07,53,2266.49,Yes,Two year,1,DSL,Credit card,Stay
+55.59,59,3297.02,Yes,Month-to-month,1,DSL,Credit card,Stay
+55.5,9,462.82,Yes,Two year,0,Fiber,Mailed check,Stay
+55.51,46,2506.62,No,Month-to-month,1,Fiber,Electronic check,Stay
+56.0,36,2013.26,Yes,One year,1,DSL,Bank transfer,Stay
+46.33,41,1754.22,Yes,Month-to-month,2,DSL,Bank transfer,Stay
+44.5,15,671.24,Yes,One year,1,None,Credit card,Stay
+39.48,13,525.46,No,Month-to-month,0,DSL,Credit card,Stay
+28.21,40,1156.84,No,One year,1,Fiber,Electronic check,Stay
+58.89,42,2498.57,Yes,Month-to-month,0,DSL,Credit card,Stay
+72.72,14,989.3,Yes,Month-to-month,0,DSL,Credit card,LateChurn
+45.22,15,791.99,No,Month-to-month,1,None,Electronic check,Stay
+44.94,36,1538.19,Yes,Two year,2,DSL,Electronic check,Stay
+49.3,44,2102.68,Yes,Two year,3,Fiber,Credit card,Stay
+46.71,2,89.59,Yes,Month-to-month,1,Fiber,Bank transfer,EarlyChurn
+29.15,52,1646.76,Yes,Month-to-month,1,DSL,Electronic check,Stay
+79.57,18,1519.02,Yes,Two year,5,Fiber,Credit card,LateChurn
+62.9,56,3618.35,No,Month-to-month,2,Fiber,Bank transfer,Stay
+42.19,53,2369.59,Yes,One year,0,Fiber,Credit card,Stay
+60.35,63,3734.53,Yes,One year,0,DSL,Electronic check,Stay
+47.11,37,1521.02,No,Month-to-month,0,Fiber,Mailed check,Stay
+51.19,50,2607.48,Yes,Month-to-month,0,DSL,Bank transfer,Stay
+61.55,36,2132.28,No,Month-to-month,0,Fiber,Electronic check,Stay
+72.15,23,1637.65,No,Month-to-month,3,DSL,Electronic check,LateChurn
+82.35,46,3846.89,Yes,Month-to-month,1,Fiber,Credit card,LateChurn
+85.67,49,4110.04,No,Month-to-month,1,DSL,Bank transfer,Stay
+50.52,38,1892.63,Yes,Month-to-month,0,Fiber,Credit card,LateChurn
+46.0,20,1001.97,Yes,Month-to-month,1,Fiber,Bank transfer,LateChurn
+56.79,19,1172.57,Yes,Two year,2,Fiber,Mailed check,Stay
+57.31,67,3907.5,Yes,Month-to-month,3,Fiber,Credit card,Stay
+41.78,64,2784.38,Yes,Month-to-month,0,DSL,Mailed check,Stay
+43.83,56,2414.08,Yes,Month-to-month,1,None,Credit card,Stay
+69.64,22,1516.37,Yes,Month-to-month,2,Fiber,Bank transfer,Stay
+84.55,34,2952.42,No,Month-to-month,1,Fiber,Electronic check,Stay
+50.92,1,126.65,Yes,One year,0,DSL,Credit card,Stay
+43.34,41,1858.91,No,One year,1,DSL,Mailed check,Stay
+49.9,13,734.96,Yes,Month-to-month,0,Fiber,Electronic check,LateChurn
+37.09,72,2840.56,Yes,One year,1,Fiber,Electronic check,Stay
+50.09,29,1506.22,Yes,Month-to-month,3,DSL,Electronic check,Stay
+62.6,3,103.25,No,Month-to-month,1,Fiber,Credit card,EarlyChurn
+53.54,0,31.16,No,Month-to-month,0,Fiber,Electronic check,EarlyChurn
+77.22,49,3744.46,Yes,Month-to-month,0,Fiber,Electronic check,Stay
+57.72,39,2188.48,No,Month-to-month,2,DSL,Electronic check,LateChurn
+63.66,51,3343.53,Yes,Month-to-month,1,Fiber,Electronic check,Stay
+52.32,69,3754.72,Yes,Month-to-month,1,Fiber,Electronic check,Stay
+78.68,23,1848.77,No,Two year,3,Fiber,Bank transfer,Stay
+33.0,40,1355.88,No,One year,1,None,Credit card,Stay
+49.54,10,464.12,Yes,Month-to-month,0,Fiber,Electronic check,Stay
+33.87,15,474.48,Yes,Month-to-month,0,Fiber,Credit card,Stay
+69.87,21,1332.08,Yes,One year,1,Fiber,Mailed check,Stay
+70.31,4,344.71,Yes,Two year,0,Fiber,Electronic check,EarlyChurn
+45.72,8,331.27,Yes,Month-to-month,1,Fiber,Bank transfer,Stay
+84.85,39,3358.41,Yes,One year,0,DSL,Electronic check,Stay
+49.65,36,1825.4,Yes,One year,1,Fiber,Bank transfer,Stay
+30.1,50,1346.79,No,Two year,1,None,Electronic check,Stay
+49.94,47,2447.26,No,Month-to-month,1,Fiber,Bank transfer,Stay
+61.48,46,2854.67,Yes,Month-to-month,1,DSL,Electronic check,Stay
+50.78,18,948.91,Yes,Month-to-month,2,Fiber,Bank transfer,Stay
+95.78,41,3816.06,Yes,Month-to-month,0,Fiber,Credit card,Stay
+70.4,25,1772.2,Yes,Month-to-month,0,Fiber,Credit card,Stay
+86.16,26,2180.76,Yes,Two year,0,DSL,Mailed check,Stay
+79.95,36,2881.73,Yes,One year,0,None,Mailed check,Stay
+24.66,28,851.84,No,Month-to-month,0,Fiber,Bank transfer,Stay
+48.2,9,349.92,No,One year,1,DSL,Bank transfer,Stay
+10.0,62,489.28,No,Month-to-month,2,DSL,Electronic check,Stay
+43.36,28,1208.91,Yes,Month-to-month,0,Fiber,Bank transfer,Stay
+75.07,3,223.69,Yes,Month-to-month,1,DSL,Bank transfer,Stay
+39.82,47,1899.31,No,One year,2,DSL,Bank transfer,Stay
+43.54,21,1033.82,No,Two year,0,DSL,Electronic check,Stay
+60.87,57,3412.67,Yes,One year,1,Fiber,Bank transfer,Stay
+69.17,20,1419.69,Yes,Month-to-month,0,Fiber,Credit card,LateChurn
+48.59,62,2917.56,No,Month-to-month,1,Fiber,Bank transfer,Stay
+50.4,71,3475.95,No,One year,0,DSL,Electronic check,Stay
+69.56,38,2670.28,Yes,Two year,2,Fiber,Electronic check,Stay
+59.57,36,2209.22,No,Month-to-month,0,Fiber,Bank transfer,Stay
+49.86,11,515.5,No,Month-to-month,2,DSL,Electronic check,EarlyChurn
+60.66,13,699.32,No,Month-to-month,1,Fiber,Credit card,LateChurn
+56.37,14,684.43,Yes,Two year,1,Fiber,Bank transfer,LateChurn
+59.58,61,3598.17,Yes,Month-to-month,2,None,Electronic check,Stay
+91.02,63,5721.08,No,One year,1,None,Bank transfer,Stay
+49.51,27,1386.34,Yes,Month-to-month,1,Fiber,Electronic check,Stay
+45.28,61,2703.37,No,One year,1,Fiber,Electronic check,Stay
+80.45,28,2142.62,Yes,One year,1,Fiber,Bank transfer,Stay
+42.3,11,369.57,Yes,One year,1,Fiber,Credit card,Stay
+85.96,24,1927.29,Yes,One year,2,Fiber,Electronic check,Stay
+51.5,30,1493.34,Yes,Month-to-month,1,DSL,Credit card,Stay
+56.33,10,555.29,Yes,One year,0,Fiber,Electronic check,Stay
+68.21,49,3435.38,Yes,One year,3,Fiber,Electronic check,Stay
+76.84,32,2569.48,No,Two year,2,Fiber,Electronic check,Stay
+72.95,54,4020.83,Yes,Month-to-month,3,DSL,Electronic check,Stay
+51.33,40,2006.11,Yes,Month-to-month,0,Fiber,Credit card,LateChurn
+48.4,44,2109.9,No,Month-to-month,2,Fiber,Credit card,Stay
+61.25,33,2073.66,Yes,One year,4,Fiber,Bank transfer,Stay
+57.42,43,2494.24,Yes,Two year,1,Fiber,Electronic check,Stay
+43.44,27,1266.13,Yes,Month-to-month,1,Fiber,Mailed check,Stay
+62.39,25,1483.97,No,Month-to-month,1,Fiber,Credit card,Stay
+72.89,16,1211.87,Yes,One year,0,None,Electronic check,Stay
+58.0,62,3619.24,Yes,Month-to-month,1,None,Bank transfer,Stay
+83.15,62,5159.7,Yes,Month-to-month,2,Fiber,Electronic check,LateChurn
+62.39,61,3829.1,Yes,Month-to-month,3,DSL,Bank transfer,Stay
+52.2,63,3189.0,Yes,Month-to-month,0,Fiber,Credit card,Stay
+56.8,18,1054.89,Yes,Month-to-month,2,Fiber,Bank transfer,Stay
+44.92,41,1813.22,Yes,One year,1,Fiber,Credit card,Stay
+36.44,70,2528.78,Yes,Month-to-month,1,Fiber,Mailed check,Stay
+63.58,51,3221.37,No,Month-to-month,0,DSL,Bank transfer,Stay
+39.64,10,556.65,Yes,One year,1,DSL,Mailed check,Stay
+48.55,66,3244.12,Yes,Month-to-month,0,Fiber,Bank transfer,Stay
+53.39,42,2281.32,Yes,One year,1,DSL,Credit card,Stay
+61.93,11,824.67,Yes,Month-to-month,0,Fiber,Electronic check,EarlyChurn
+63.3,12,855.27,Yes,Month-to-month,1,Fiber,Electronic check,EarlyChurn
+55.98,9,598.52,No,Month-to-month,0,DSL,Electronic check,Stay
+20.24,16,251.95,Yes,Month-to-month,0,DSL,Mailed check,Stay
+51.28,14,710.26,Yes,Month-to-month,2,Fiber,Electronic check,Stay
+41.04,72,2948.66,No,Month-to-month,0,DSL,Bank transfer,Stay
+53.0,43,2355.0,Yes,Two year,3,Fiber,Mailed check,Stay
+72.84,51,3836.45,Yes,Month-to-month,0,Fiber,Bank transfer,Stay
+69.49,5,401.72,Yes,Month-to-month,0,DSL,Mailed check,Stay
+58.97,51,3074.56,Yes,One year,2,Fiber,Electronic check,Stay
+64.1,53,3480.37,No,One year,1,None,Mailed check,Stay
+28.21,0,41.01,Yes,Month-to-month,0,DSL,Credit card,Stay
+58.51,3,75.86,No,One year,0,DSL,Credit card,Stay
+66.24,36,2442.21,No,Month-to-month,2,DSL,Mailed check,Stay
+42.29,1,0.0,No,Month-to-month,1,Fiber,Bank transfer,Stay
+62.29,26,1565.15,No,One year,1,DSL,Electronic check,Stay
+48.15,70,3434.7,Yes,Month-to-month,1,Fiber,Electronic check,Stay
+73.01,68,4897.25,Yes,Month-to-month,0,None,Bank transfer,Stay
+74.95,25,1928.18,No,Month-to-month,1,Fiber,Bank transfer,Stay
+45.37,72,3240.14,No,Two year,2,Fiber,Credit card,Stay
+81.33,40,3251.65,No,Month-to-month,2,DSL,Credit card,LateChurn
+51.58,38,1937.44,No,Month-to-month,1,Fiber,Electronic check,Stay
+92.12,35,3262.65,No,Month-to-month,1,Fiber,Electronic check,LateChurn
+46.15,56,2565.5,Yes,Month-to-month,1,DSL,Mailed check,Stay
+56.15,47,2619.23,Yes,One year,1,Fiber,Electronic check,Stay
+58.84,42,2504.25,Yes,One year,0,None,Electronic check,Stay
+41.49,68,2808.07,No,One year,2,Fiber,Bank transfer,Stay
+23.94,21,368.7,Yes,One year,1,DSL,Electronic check,Stay
+40.61,40,1578.71,Yes,Month-to-month,1,Fiber,Electronic check,Stay
+74.43,5,298.57,Yes,One year,0,Fiber,Credit card,EarlyChurn
+49.08,23,1171.69,Yes,Month-to-month,0,DSL,Credit card,Stay
+49.12,50,2487.79,Yes,Month-to-month,0,Fiber,Electronic check,Stay
+82.3,2,214.64,Yes,Month-to-month,1,Fiber,Bank transfer,Stay
+63.88,38,2475.5,Yes,Month-to-month,1,Fiber,Bank transfer,Stay
+67.64,47,3265.58,Yes,Month-to-month,4,Fiber,Mailed check,Stay
+70.29,6,433.37,Yes,Month-to-month,0,Fiber,Credit card,Stay
+38.67,30,1216.41,No,Month-to-month,1,None,Bank transfer,Stay
+57.25,3,192.7,No,Month-to-month,0,Fiber,Credit card,Stay
+57.7,69,3972.91,No,Month-to-month,0,DSL,Credit card,Stay
+52.14,69,3435.23,Yes,Month-to-month,1,DSL,Electronic check,Stay
+35.33,42,1493.92,Yes,One year,3,DSL,Bank transfer,Stay
+63.35,7,478.64,Yes,Month-to-month,2,Fiber,Bank transfer,Stay
+25.15,46,1148.34,No,Month-to-month,3,DSL,Bank transfer,Stay
+38.13,56,2116.78,No,Two year,3,Fiber,Bank transfer,Stay
+40.43,46,1875.41,Yes,Month-to-month,1,None,Credit card,Stay
+47.58,57,2596.91,Yes,Two year,0,Fiber,Bank transfer,Stay
+70.14,39,2776.47,Yes,Month-to-month,0,DSL,Credit card,Stay
+84.82,64,5461.74,Yes,Month-to-month,3,DSL,Electronic check,Stay
+86.0,28,2614.26,Yes,Month-to-month,1,Fiber,Bank transfer,Stay
+69.51,72,4934.17,Yes,One year,0,Fiber,Bank transfer,Stay
+62.91,33,1981.45,Yes,One year,0,Fiber,Electronic check,Stay
+12.94,71,1137.53,Yes,Two year,1,None,Mailed check,Stay
+75.34,49,3879.42,Yes,Month-to-month,0,DSL,Credit card,Stay
+102.32,28,2881.85,No,Month-to-month,1,None,Electronic check,Stay
+63.15,17,1050.71,No,Month-to-month,0,Fiber,Mailed check,LateChurn
+59.21,65,3717.62,Yes,One year,3,None,Electronic check,Stay
+67.58,13,849.06,Yes,One year,0,Fiber,Electronic check,Stay
+68.12,69,4721.85,No,Two year,0,Fiber,Electronic check,Stay
+57.43,65,3778.56,Yes,One year,0,DSL,Electronic check,Stay
+48.27,45,2318.05,No,Month-to-month,3,Fiber,Electronic check,Stay
+61.51,49,3027.51,Yes,One year,0,DSL,Electronic check,Stay
+30.31,41,1341.64,Yes,One year,1,DSL,Bank transfer,Stay
+21.12,63,1285.55,No,Two year,0,DSL,Bank transfer,Stay
+79.5,11,996.78,Yes,Two year,1,Fiber,Bank transfer,Stay
+46.75,26,1134.42,No,Month-to-month,1,None,Electronic check,Stay
+67.89,25,1752.53,No,Month-to-month,3,Fiber,Bank transfer,LateChurn
+82.98,42,3447.69,No,One year,1,DSL,Electronic check,Stay
+76.97,36,2804.24,Yes,Month-to-month,1,Fiber,Electronic check,Stay
+45.04,44,2039.99,Yes,One year,1,DSL,Electronic check,Stay
+60.85,21,1299.07,Yes,Two year,2,Fiber,Electronic check,Stay
+34.01,65,2049.18,No,One year,0,Fiber,Credit card,Stay
+53.12,22,1269.12,No,Two year,0,Fiber,Electronic check,Stay
+73.83,64,4796.8,Yes,One year,4,Fiber,Electronic check,Stay
+55.58,6,384.54,Yes,Month-to-month,0,DSL,Credit card,EarlyChurn
+10.0,18,153.48,Yes,Month-to-month,1,None,Electronic check,Stay
+14.48,51,653.93,Yes,Month-to-month,2,DSL,Electronic check,Stay
+40.57,70,2816.92,Yes,Month-to-month,4,Fiber,Mailed check,Stay
+79.0,17,1217.16,Yes,One year,2,Fiber,Electronic check,LateChurn
+58.58,27,1498.43,Yes,Two year,2,DSL,Bank transfer,Stay
+57.54,68,3987.73,Yes,Month-to-month,2,None,Bank transfer,Stay
+31.31,44,1118.24,No,Two year,0,None,Credit card,Stay
+57.64,47,2754.0,Yes,Month-to-month,1,Fiber,Bank transfer,Stay
+14.05,72,918.25,No,Month-to-month,0,DSL,Mailed check,Stay
+61.15,70,4335.71,Yes,Month-to-month,0,DSL,Credit card,Stay
+76.23,29,2179.24,No,Two year,0,None,Bank transfer,Stay
+40.28,42,1709.68,No,One year,1,Fiber,Credit card,Stay
+74.52,46,3321.15,Yes,Month-to-month,0,Fiber,Electronic check,LateChurn
+42.04,59,2464.99,Yes,Month-to-month,1,DSL,Credit card,Stay
+57.65,72,4241.12,No,One year,4,None,Electronic check,Stay
+52.55,14,756.89,Yes,One year,1,DSL,Electronic check,LateChurn
+56.69,45,2475.94,Yes,Month-to-month,0,Fiber,Electronic check,Stay
+82.49,24,2047.93,Yes,Two year,1,Fiber,Electronic check,Stay
+70.86,48,3329.66,Yes,One year,0,Fiber,Credit card,Stay
+42.8,14,693.85,Yes,Month-to-month,1,Fiber,Mailed check,Stay
+10.0,57,544.92,Yes,Month-to-month,1,DSL,Mailed check,Stay
+71.11,62,4436.37,Yes,Month-to-month,0,DSL,Electronic check,Stay
+68.75,57,3852.56,No,Month-to-month,0,DSL,Mailed check,Stay
+57.98,58,3437.22,Yes,One year,0,Fiber,Credit card,Stay
+44.95,69,3200.82,Yes,Month-to-month,1,None,Bank transfer,Stay
+83.77,11,935.17,Yes,Month-to-month,3,DSL,Mailed check,EarlyChurn
+22.83,47,1068.07,Yes,Two year,2,Fiber,Credit card,Stay
+40.88,43,1572.26,Yes,Month-to-month,2,Fiber,Mailed check,Stay
+28.61,18,673.06,Yes,Two year,1,DSL,Bank transfer,Stay
+61.68,52,3179.22,Yes,One year,0,Fiber,Bank transfer,Stay
+46.6,4,180.67,No,Month-to-month,1,Fiber,Bank transfer,Stay
+93.0,28,2821.08,Yes,Month-to-month,1,Fiber,Credit card,Stay
+55.32,5,294.13,Yes,One year,0,Fiber,Mailed check,Stay
+50.7,21,948.25,Yes,Two year,1,Fiber,Mailed check,Stay
+65.31,70,4563.37,No,One year,2,Fiber,Electronic check,Stay
+41.82,57,2450.23,Yes,Two year,2,Fiber,Bank transfer,Stay
+35.49,60,2077.07,Yes,Month-to-month,1,Fiber,Electronic check,Stay
+64.63,71,4541.45,Yes,Month-to-month,1,None,Electronic check,Stay
+46.2,43,1876.9,Yes,One year,0,Fiber,Electronic check,Stay
+72.57,71,4994.18,Yes,Month-to-month,3,Fiber,Electronic check,Stay
+61.03,65,3943.87,No,Month-to-month,2,DSL,Credit card,Stay
+57.1,36,1916.71,Yes,Month-to-month,0,DSL,Mailed check,Stay
+56.23,63,3725.49,No,One year,1,Fiber,Electronic check,Stay
+53.45,18,850.83,Yes,Month-to-month,4,Fiber,Electronic check,LateChurn
+62.34,26,1588.11,Yes,Month-to-month,0,None,Mailed check,Stay
+47.85,71,3416.11,No,Two year,0,DSL,Bank transfer,Stay
+19.76,59,1188.28,Yes,Month-to-month,2,Fiber,Mailed check,Stay
+56.4,46,2525.63,Yes,Two year,2,Fiber,Bank transfer,Stay
+46.71,14,675.44,Yes,Month-to-month,1,None,Credit card,Stay
+30.22,10,363.36,Yes,Month-to-month,4,Fiber,Bank transfer,Stay
+69.05,71,4812.47,Yes,Month-to-month,0,Fiber,Electronic check,Stay
+48.16,58,2916.89,No,One year,4,DSL,Electronic check,Stay
+23.59,23,532.63,No,Two year,0,DSL,Bank transfer,Stay
+53.65,10,440.09,No,Month-to-month,3,Fiber,Mailed check,Stay
+42.85,20,762.34,Yes,Month-to-month,2,Fiber,Bank transfer,LateChurn
+24.37,7,67.15,Yes,Month-to-month,3,Fiber,Electronic check,Stay
+60.62,13,905.6,Yes,One year,2,Fiber,Electronic check,LateChurn
+36.09,29,1150.45,Yes,Month-to-month,2,Fiber,Bank transfer,Stay
+67.93,40,2761.78,No,Month-to-month,1,Fiber,Credit card,Stay
+38.85,63,2387.07,No,One year,0,None,Electronic check,Stay
+72.59,65,4902.5,No,One year,1,Fiber,Electronic check,Stay
+62.66,19,1103.86,No,Month-to-month,1,Fiber,Bank transfer,Stay
+56.95,40,2217.31,Yes,Month-to-month,1,Fiber,Bank transfer,Stay
+41.39,52,2201.86,No,Month-to-month,0,Fiber,Electronic check,Stay
+71.29,2,265.59,No,One year,2,None,Electronic check,EarlyChurn
+64.06,32,1869.51,Yes,Month-to-month,0,Fiber,Electronic check,LateChurn
+48.48,3,181.93,Yes,One year,0,DSL,Electronic check,Stay
+65.45,14,851.9,No,Two year,0,Fiber,Mailed check,Stay
+36.54,37,1251.72,Yes,Month-to-month,2,Fiber,Bank transfer,Stay
+31.96,4,159.42,Yes,Month-to-month,1,Fiber,Credit card,Stay
+53.28,64,3371.26,No,Month-to-month,2,Fiber,Electronic check,Stay
+56.28,59,3332.05,Yes,Month-to-month,1,None,Credit card,Stay
+62.7,42,2453.08,No,Month-to-month,1,Fiber,Mailed check,Stay
+56.17,22,1270.37,Yes,Month-to-month,0,Fiber,Electronic check,LateChurn
+77.33,54,4270.52,Yes,Month-to-month,2,None,Electronic check,Stay
+31.77,46,1355.13,No,Month-to-month,1,Fiber,Bank transfer,Stay
+65.23,61,3898.66,Yes,Month-to-month,0,None,Credit card,Stay
+59.06,66,3953.15,Yes,Month-to-month,2,Fiber,Mailed check,Stay
+79.41,9,820.79,Yes,Month-to-month,2,Fiber,Electronic check,Stay
+57.25,1,104.75,Yes,Two year,2,DSL,Bank transfer,Stay
+60.69,31,1987.69,Yes,Two year,0,DSL,Electronic check,Stay
+86.7,8,496.65,No,Month-to-month,3,Fiber,Mailed check,EarlyChurn
+69.33,0,0.0,Yes,Month-to-month,0,Fiber,Credit card,EarlyChurn
+65.95,27,1809.07,No,Month-to-month,0,None,Bank transfer,Stay
+47.98,30,1468.29,Yes,Month-to-month,1,DSL,Mailed check,Stay
+57.5,46,2625.14,Yes,Month-to-month,0,DSL,Bank transfer,Stay
+25.26,62,1487.5,Yes,One year,2,DSL,Credit card,Stay
+39.81,69,2733.13,No,Month-to-month,0,None,Electronic check,Stay
+66.65,57,3682.78,Yes,Month-to-month,1,DSL,Electronic check,Stay
+22.97,69,1523.43,No,Month-to-month,1,Fiber,Credit card,Stay
+56.67,24,1205.81,Yes,Month-to-month,2,Fiber,Mailed check,LateChurn
+55.32,59,3135.7,No,Month-to-month,3,DSL,Credit card,Stay
+62.0,52,3223.67,Yes,Month-to-month,0,Fiber,Mailed check,LateChurn
+24.47,72,1837.54,No,One year,1,Fiber,Credit card,Stay
+18.44,52,904.58,No,Month-to-month,2,DSL,Credit card,Stay
+74.97,2,118.52,Yes,Two year,1,None,Electronic check,Stay
+56.99,35,2134.41,No,Month-to-month,0,Fiber,Electronic check,LateChurn
+62.38,10,488.4,Yes,Month-to-month,3,DSL,Credit card,Stay
+84.1,7,501.79,No,Month-to-month,2,Fiber,Mailed check,EarlyChurn
+58.13,62,3605.48,No,Month-to-month,2,DSL,Electronic check,LateChurn
+19.65,67,1290.27,Yes,Month-to-month,1,None,Electronic check,Stay
+49.38,22,1116.49,Yes,Month-to-month,0,DSL,Mailed check,Stay
+69.73,41,2827.23,Yes,Month-to-month,0,None,Bank transfer,Stay
+47.34,57,2811.6,Yes,Two year,3,Fiber,Mailed check,Stay
+49.55,13,653.42,Yes,Month-to-month,1,Fiber,Electronic check,Stay
+44.17,3,223.34,Yes,One year,3,Fiber,Electronic check,Stay
+81.42,49,3986.54,Yes,Month-to-month,1,DSL,Electronic check,Stay
+77.38,17,1226.37,Yes,Two year,1,Fiber,Credit card,LateChurn
+22.42,56,1308.86,No,Month-to-month,1,Fiber,Bank transfer,Stay
+89.28,72,6461.49,Yes,Month-to-month,2,Fiber,Electronic check,LateChurn
+41.07,8,290.34,Yes,Month-to-month,1,Fiber,Bank transfer,Stay
+91.5,45,4011.99,Yes,Two year,1,DSL,Electronic check,Stay
+31.35,31,847.16,Yes,One year,0,Fiber,Credit card,Stay
+74.83,44,3247.89,Yes,Month-to-month,1,Fiber,Electronic check,LateChurn
+44.8,69,3044.18,Yes,Month-to-month,0,DSL,Credit card,Stay
+52.2,58,3014.47,Yes,Month-to-month,0,DSL,Bank transfer,Stay
+70.9,42,2965.54,No,Month-to-month,0,DSL,Credit card,Stay
+41.69,71,2928.84,Yes,Month-to-month,1,Fiber,Electronic check,Stay
+60.68,57,3378.8,Yes,One year,1,Fiber,Credit card,Stay
+60.53,62,3829.5,Yes,Month-to-month,4,DSL,Mailed check,Stay
+76.44,11,925.78,Yes,One year,0,DSL,Bank transfer,Stay
+79.6,66,5338.15,No,Two year,0,DSL,Electronic check,Stay
+88.82,19,1740.14,Yes,Month-to-month,2,Fiber,Credit card,Stay
+60.47,46,2808.17,Yes,Month-to-month,2,DSL,Mailed check,Stay
+62.36,70,4612.16,Yes,Month-to-month,1,DSL,Credit card,Stay
+44.77,71,3231.45,Yes,Two year,1,Fiber,Electronic check,Stay
+41.2,5,161.5,Yes,Month-to-month,0,Fiber,Bank transfer,Stay
+31.22,43,1223.87,Yes,Month-to-month,2,None,Electronic check,Stay
+50.93,65,3377.18,Yes,Month-to-month,4,Fiber,Bank transfer,Stay
+57.82,41,2361.87,Yes,One year,1,None,Bank transfer,Stay
+55.36,4,176.5,No,One year,2,Fiber,Electronic check,EarlyChurn
+65.32,40,2629.21,Yes,One year,4,Fiber,Bank transfer,Stay
+30.59,43,1236.34,Yes,Month-to-month,0,DSL,Credit card,Stay
+86.19,51,4334.92,No,One year,1,None,Mailed check,Stay
+60.53,1,0.0,Yes,Month-to-month,0,Fiber,Bank transfer,Stay
+74.68,16,1147.86,Yes,Two year,1,DSL,Electronic check,Stay
+61.21,65,4045.29,Yes,One year,2,Fiber,Electronic check,Stay
+39.22,33,1213.94,Yes,Month-to-month,1,Fiber,Bank transfer,Stay
+49.13,39,1951.93,Yes,Month-to-month,0,Fiber,Electronic check,Stay
+10.0,12,99.99,Yes,Month-to-month,1,None,Electronic check,Stay
+58.85,39,2164.9,No,Month-to-month,1,DSL,Electronic check,Stay
+53.75,21,1227.08,Yes,Month-to-month,1,Fiber,Bank transfer,Stay
+76.83,28,2211.25,No,Month-to-month,0,Fiber,Electronic check,Stay
+23.39,35,753.33,Yes,Month-to-month,1,DSL,Bank transfer,Stay
+53.59,50,2697.36,No,One year,2,Fiber,Electronic check,LateChurn
+49.5,0,0.0,Yes,Month-to-month,0,Fiber,Credit card,Stay
+32.26,48,1611.88,Yes,Month-to-month,0,DSL,Electronic check,Stay
+28.57,71,2045.44,Yes,Month-to-month,3,Fiber,Electronic check,Stay
+33.84,43,1487.1,Yes,Month-to-month,3,DSL,Mailed check,Stay
+72.71,9,578.59,Yes,Month-to-month,1,None,Bank transfer,Stay
+72.74,33,2393.3,Yes,Month-to-month,2,None,Credit card,Stay
+29.08,55,1565.58,Yes,Month-to-month,1,Fiber,Electronic check,LateChurn
+52.0,13,656.24,Yes,Month-to-month,2,Fiber,Credit card,Stay
+63.52,62,3941.26,Yes,Month-to-month,0,Fiber,Credit card,Stay
+60.86,42,2386.29,No,Month-to-month,0,Fiber,Electronic check,Stay
+27.67,15,432.3,Yes,Month-to-month,1,DSL,Credit card,Stay
+44.17,68,2981.19,Yes,Two year,1,DSL,Bank transfer,Stay
+29.16,9,198.46,Yes,Month-to-month,2,DSL,Bank transfer,Stay
+73.3,21,1672.0,Yes,Two year,3,Fiber,Credit card,Stay
+101.72,46,4808.81,No,Month-to-month,1,Fiber,Electronic check,Stay
+54.1,33,1666.4,No,Month-to-month,1,DSL,Electronic check,Stay
+16.38,30,419.88,Yes,Month-to-month,0,DSL,Credit card,Stay
+69.73,4,341.99,No,Month-to-month,0,Fiber,Mailed check,Stay
+83.02,13,1025.07,Yes,One year,1,DSL,Bank transfer,Stay
+81.62,6,477.2,Yes,Month-to-month,0,None,Mailed check,Stay
+57.96,3,146.88,No,One year,1,DSL,Bank transfer,Stay
+64.54,14,926.08,Yes,Month-to-month,0,Fiber,Mailed check,LateChurn
+56.71,55,3081.12,No,One year,1,Fiber,Electronic check,Stay
+67.97,46,3131.16,Yes,One year,2,Fiber,Credit card,Stay
+71.95,4,270.56,Yes,Month-to-month,1,DSL,Bank transfer,EarlyChurn
+41.44,19,745.97,Yes,Month-to-month,1,Fiber,Electronic check,Stay
+44.44,67,2994.04,No,Month-to-month,1,DSL,Electronic check,LateChurn
+48.85,69,3332.82,No,One year,3,None,Electronic check,Stay
+50.85,57,2796.44,Yes,One year,1,None,Bank transfer,Stay
+58.45,30,1746.12,Yes,Month-to-month,0,DSL,Electronic check,Stay
+75.14,54,3978.43,Yes,Two year,2,Fiber,Bank transfer,Stay
+31.48,45,1459.5,Yes,Month-to-month,2,DSL,Electronic check,Stay
+71.53,35,2489.93,Yes,One year,3,None,Mailed check,Stay
+51.45,41,2079.3,Yes,Two year,1,DSL,Electronic check,Stay
+10.0,33,431.02,Yes,Month-to-month,1,DSL,Bank transfer,Stay
+47.82,36,1723.2,No,Two year,0,Fiber,Electronic check,Stay
+50.09,13,655.01,Yes,Month-to-month,2,Fiber,Electronic check,Stay
+64.87,29,1987.91,Yes,One year,2,DSL,Bank transfer,Stay
+65.61,43,2881.97,Yes,Month-to-month,1,None,Bank transfer,Stay
+54.89,32,1794.8,Yes,Two year,2,DSL,Bank transfer,Stay
+40.34,14,623.83,Yes,Two year,0,Fiber,Mailed check,Stay
+72.15,72,5187.19,Yes,One year,1,Fiber,Credit card,Stay
+42.81,22,924.11,Yes,Month-to-month,1,Fiber,Electronic check,Stay
+33.61,6,87.8,Yes,One year,1,None,Mailed check,EarlyChurn
+43.45,32,1323.87,No,Month-to-month,1,DSL,Bank transfer,Stay
+45.31,70,3119.89,Yes,Two year,0,DSL,Bank transfer,Stay
+52.95,46,2516.87,Yes,Month-to-month,2,None,Mailed check,Stay
+46.94,18,780.44,Yes,Month-to-month,0,Fiber,Mailed check,Stay
+48.44,67,3263.93,Yes,Two year,0,DSL,Bank transfer,Stay
+68.35,58,3993.64,Yes,Month-to-month,0,Fiber,Electronic check,Stay
+69.34,69,4812.43,Yes,Month-to-month,0,DSL,Credit card,Stay
+64.59,16,1113.86,Yes,Month-to-month,2,DSL,Electronic check,Stay
+49.43,33,1529.26,Yes,Two year,1,Fiber,Electronic check,Stay
+42.99,28,1323.89,Yes,Month-to-month,0,None,Electronic check,Stay
+50.83,68,3370.39,Yes,One year,0,None,Credit card,Stay
+52.36,52,2703.71,Yes,Month-to-month,1,Fiber,Electronic check,Stay
+70.15,15,1094.06,Yes,Month-to-month,3,Fiber,Electronic check,Stay
+49.96,67,3322.47,Yes,Two year,1,Fiber,Electronic check,Stay
+33.31,23,676.68,No,One year,1,Fiber,Bank transfer,Stay
+39.93,31,1055.25,No,Month-to-month,1,Fiber,Credit card,Stay
+86.76,23,1978.51,No,Two year,1,Fiber,Credit card,Stay
+38.21,44,1798.96,Yes,Two year,1,DSL,Mailed check,Stay
+32.25,10,423.62,No,Month-to-month,2,DSL,Mailed check,Stay
+49.75,25,1070.02,No,One year,2,Fiber,Bank transfer,Stay
+86.7,71,6180.06,Yes,Two year,2,Fiber,Bank transfer,Stay
+56.74,15,879.47,Yes,Month-to-month,1,Fiber,Electronic check,LateChurn
+60.27,25,1415.49,Yes,Month-to-month,0,DSL,Electronic check,LateChurn
+26.62,68,1722.62,Yes,Month-to-month,3,Fiber,Credit card,Stay
+28.02,33,871.73,Yes,One year,1,Fiber,Bank transfer,LateChurn
+54.96,68,3663.89,Yes,Month-to-month,3,None,Mailed check,Stay
+46.76,44,2014.51,Yes,One year,0,Fiber,Credit card,Stay
+62.01,71,4330.82,Yes,Month-to-month,0,DSL,Electronic check,LateChurn
+35.16,63,2284.09,No,Month-to-month,1,None,Bank transfer,Stay
+73.95,71,5193.84,No,Two year,1,None,Electronic check,Stay
+79.43,48,3763.45,Yes,Month-to-month,0,None,Credit card,LateChurn
+27.16,65,1607.29,Yes,Month-to-month,4,None,Credit card,Stay
+59.41,55,3254.04,Yes,Month-to-month,1,Fiber,Credit card,Stay
+49.97,40,1942.35,Yes,Two year,2,DSL,Mailed check,Stay
+80.97,1,0.0,Yes,One year,1,Fiber,Mailed check,EarlyChurn
+59.06,22,1226.61,Yes,Month-to-month,1,DSL,Electronic check,LateChurn
+72.16,30,2149.86,Yes,Month-to-month,1,Fiber,Electronic check,Stay
+53.63,28,1532.96,No,Month-to-month,0,DSL,Mailed check,Stay
+60.66,53,3339.97,Yes,One year,1,DSL,Electronic check,Stay
+93.39,21,2173.94,No,Month-to-month,1,DSL,Bank transfer,Stay
+92.37,62,5708.82,Yes,One year,4,None,Electronic check,Stay
+24.46,23,453.3,Yes,One year,0,None,Mailed check,Stay
+61.86,40,2476.41,No,Two year,2,DSL,Electronic check,Stay
+59.34,55,3197.4,Yes,Two year,0,DSL,Bank transfer,Stay
+35.67,16,569.96,Yes,Month-to-month,1,Fiber,Bank transfer,Stay
+41.18,68,2862.31,Yes,One year,1,Fiber,Bank transfer,Stay
+58.33,38,2226.68,No,Month-to-month,0,Fiber,Bank transfer,Stay
+72.21,41,2979.16,Yes,One year,0,DSL,Bank transfer,Stay
+64.42,22,1410.29,No,Month-to-month,1,None,Bank transfer,Stay
+47.46,52,2393.55,Yes,Month-to-month,1,Fiber,Mailed check,Stay
+35.9,15,450.76,Yes,Month-to-month,3,DSL,Credit card,Stay
+17.32,20,247.71,Yes,One year,1,DSL,Bank transfer,Stay
+82.72,8,711.83,No,One year,0,None,Electronic check,Stay
+44.98,65,2894.25,Yes,Month-to-month,0,DSL,Credit card,Stay
+39.53,17,718.66,Yes,Month-to-month,2,DSL,Credit card,Stay
+61.08,38,2279.02,Yes,Month-to-month,1,None,Electronic check,Stay
+53.45,49,2592.98,Yes,One year,1,Fiber,Bank transfer,Stay
+54.7,48,2650.34,No,Month-to-month,0,Fiber,Credit card,Stay
+66.83,39,2600.37,Yes,Month-to-month,0,None,Electronic check,Stay
+46.25,63,2825.09,Yes,Month-to-month,3,None,Bank transfer,Stay
+35.96,20,638.3,No,Month-to-month,3,Fiber,Bank transfer,Stay
+52.43,23,1224.72,Yes,Two year,1,Fiber,Bank transfer,LateChurn
+56.18,38,1965.93,Yes,Month-to-month,2,Fiber,Mailed check,Stay
+35.41,13,522.11,Yes,Month-to-month,1,Fiber,Electronic check,Stay
+35.11,58,2059.31,Yes,One year,1,DSL,Bank transfer,Stay
+36.15,40,1448.38,Yes,Two year,2,Fiber,Mailed check,Stay
+69.68,58,4109.01,No,Month-to-month,0,Fiber,Mailed check,Stay
+79.92,59,4702.66,Yes,Month-to-month,0,DSL,Mailed check,Stay
+77.92,47,3742.26,Yes,Month-to-month,3,Fiber,Electronic check,Stay
+38.56,62,2443.21,Yes,One year,2,Fiber,Electronic check,Stay
+42.51,23,952.69,Yes,Month-to-month,1,Fiber,Mailed check,Stay
+32.01,3,28.45,Yes,Month-to-month,0,Fiber,Credit card,EarlyChurn
+88.06,22,1951.41,Yes,Month-to-month,3,Fiber,Bank transfer,LateChurn
+46.28,57,2620.03,No,Month-to-month,0,None,Credit card,Stay
+54.32,62,3321.82,Yes,Month-to-month,1,Fiber,Electronic check,Stay
+46.43,20,922.95,Yes,Month-to-month,2,DSL,Electronic check,Stay
+58.01,48,2724.61,Yes,Month-to-month,1,Fiber,Credit card,Stay
+36.12,7,404.65,Yes,Month-to-month,2,None,Electronic check,Stay
+43.83,45,1960.53,Yes,Month-to-month,0,Fiber,Bank transfer,Stay
+38.58,21,917.6,Yes,Two year,1,Fiber,Bank transfer,Stay
+12.43,30,428.95,Yes,Month-to-month,1,Fiber,Bank transfer,Stay
+59.58,8,622.88,Yes,One year,0,DSL,Bank transfer,Stay
+68.28,15,1048.51,Yes,Month-to-month,2,None,Electronic check,Stay
+72.46,27,1863.75,Yes,Month-to-month,1,Fiber,Credit card,LateChurn
+83.06,17,1443.05,No,Month-to-month,2,Fiber,Electronic check,LateChurn
+72.1,35,2614.46,Yes,Month-to-month,2,None,Electronic check,Stay
+53.7,63,3269.66,Yes,Month-to-month,0,Fiber,Electronic check,Stay
+64.77,67,4370.29,Yes,One year,1,Fiber,Credit card,Stay
+45.44,67,3194.24,Yes,One year,1,Fiber,Credit card,Stay
+69.27,63,4426.28,Yes,Month-to-month,0,DSL,Mailed check,Stay
+49.83,52,2715.67,Yes,Month-to-month,2,DSL,Credit card,Stay
+13.15,54,696.94,No,Month-to-month,1,Fiber,Mailed check,Stay
+54.43,0,0.0,Yes,Month-to-month,2,DSL,Credit card,Stay
+56.1,7,414.47,Yes,Month-to-month,2,DSL,Electronic check,EarlyChurn
+33.85,29,986.32,Yes,One year,1,DSL,Electronic check,Stay
+63.54,32,2107.92,Yes,Two year,0,DSL,Bank transfer,Stay
+76.37,22,1686.58,Yes,One year,1,Fiber,Electronic check,Stay
+34.19,24,768.21,Yes,Month-to-month,0,None,Mailed check,Stay
+68.61,28,1958.53,No,Month-to-month,1,DSL,Mailed check,Stay
+70.61,71,5079.66,Yes,Month-to-month,3,Fiber,Mailed check,Stay
+37.89,28,898.09,Yes,Month-to-month,0,Fiber,Bank transfer,Stay
+47.02,66,2983.35,Yes,Month-to-month,2,Fiber,Mailed check,Stay
+35.32,9,372.42,Yes,One year,0,None,Bank transfer,Stay
+44.58,66,3039.69,Yes,One year,1,DSL,Credit card,Stay
+54.1,46,2429.12,Yes,Month-to-month,0,DSL,Bank transfer,Stay
+75.99,61,4469.12,Yes,Two year,2,Fiber,Mailed check,Stay
+43.5,21,759.62,Yes,Month-to-month,0,Fiber,Electronic check,Stay
+27.02,54,1457.42,Yes,Month-to-month,1,DSL,Credit card,Stay
+10.0,53,451.21,No,Month-to-month,1,DSL,Bank transfer,Stay
+42.95,51,2278.91,Yes,Month-to-month,2,Fiber,Credit card,Stay
+31.36,46,1413.62,Yes,Month-to-month,1,DSL,Electronic check,Stay
+58.34,38,2154.05,No,Month-to-month,2,DSL,Electronic check,Stay
+59.13,65,3792.88,Yes,Month-to-month,2,Fiber,Bank transfer,Stay
+26.44,42,1004.44,No,Month-to-month,0,DSL,Electronic check,Stay
+61.52,49,2992.72,Yes,Month-to-month,2,Fiber,Credit card,Stay
+51.19,35,1810.09,Yes,Month-to-month,2,DSL,Mailed check,Stay
+50.44,7,201.51,No,Two year,2,Fiber,Electronic check,EarlyChurn
+45.63,36,1692.14,Yes,One year,0,Fiber,Electronic check,Stay
+72.29,62,4516.1,Yes,Month-to-month,1,None,Bank transfer,Stay
+65.7,11,678.3,No,One year,1,DSL,Electronic check,EarlyChurn
+58.37,62,3468.73,Yes,One year,2,DSL,Mailed check,Stay
+75.72,17,1263.94,Yes,One year,1,Fiber,Bank transfer,Stay
+55.63,9,469.11,Yes,One year,1,None,Bank transfer,Stay
+57.5,17,945.7,Yes,Month-to-month,2,Fiber,Bank transfer,LateChurn
+64.64,70,4531.86,Yes,Month-to-month,1,Fiber,Bank transfer,Stay
+50.13,24,1293.26,Yes,Two year,2,DSL,Electronic check,Stay
+33.36,63,1989.31,Yes,Month-to-month,2,DSL,Mailed check,LateChurn
+86.72,34,2837.92,Yes,One year,2,Fiber,Electronic check,LateChurn
+71.97,32,2350.98,No,One year,0,None,Electronic check,Stay
+31.61,32,1069.93,Yes,Two year,1,Fiber,Electronic check,Stay
+37.3,22,802.75,Yes,Month-to-month,0,DSL,Electronic check,Stay
+35.82,66,2309.73,No,Month-to-month,2,Fiber,Credit card,Stay
+27.57,48,1395.04,Yes,Two year,0,None,Bank transfer,Stay
+61.52,11,683.76,No,Month-to-month,0,Fiber,Electronic check,Stay
+82.04,68,5529.35,Yes,Month-to-month,0,Fiber,Electronic check,LateChurn
+61.97,31,1856.78,Yes,One year,1,Fiber,Mailed check,Stay
+83.07,1,74.89,Yes,Month-to-month,0,Fiber,Bank transfer,Stay
+47.47,18,903.12,Yes,Month-to-month,2,DSL,Electronic check,LateChurn
+59.73,71,4367.31,Yes,Month-to-month,1,DSL,Bank transfer,Stay
+38.32,70,2703.91,Yes,One year,1,Fiber,Credit card,Stay
+55.39,21,1150.2,Yes,Month-to-month,1,Fiber,Mailed check,Stay
+74.33,36,2613.74,Yes,Month-to-month,2,DSL,Electronic check,Stay
+67.84,39,2626.56,Yes,Month-to-month,4,Fiber,Bank transfer,LateChurn
+73.37,43,3069.94,No,Two year,2,DSL,Credit card,Stay
+47.66,47,2332.83,Yes,Month-to-month,0,DSL,Bank transfer,Stay
+71.43,70,4926.07,No,Month-to-month,1,Fiber,Credit card,Stay
+81.1,20,1612.42,Yes,Two year,1,Fiber,Credit card,Stay
+65.14,50,3304.59,No,Month-to-month,0,Fiber,Electronic check,Stay
+29.98,17,592.94,No,Two year,0,Fiber,Bank transfer,Stay
+60.08,37,2168.34,Yes,Two year,0,DSL,Credit card,Stay
+59.4,43,2705.09,Yes,Two year,3,Fiber,Credit card,Stay
+42.9,26,896.43,Yes,Month-to-month,0,DSL,Bank transfer,Stay
+36.45,31,1022.9,Yes,Month-to-month,1,Fiber,Bank transfer,Stay
+40.38,56,2211.02,No,Month-to-month,2,DSL,Bank transfer,Stay
+75.68,47,3614.29,Yes,Month-to-month,0,DSL,Bank transfer,Stay
+57.39,29,1656.34,Yes,Two year,1,None,Electronic check,Stay
+85.08,22,1938.34,No,Month-to-month,1,Fiber,Bank transfer,Stay
+22.65,55,1215.97,Yes,Month-to-month,1,DSL,Bank transfer,Stay
+62.6,27,1745.39,Yes,Two year,3,DSL,Bank transfer,Stay
+83.8,14,1234.1,Yes,Month-to-month,0,Fiber,Electronic check,Stay
+87.97,6,588.05,Yes,Month-to-month,1,Fiber,Electronic check,Stay
+45.3,1,111.26,Yes,Month-to-month,1,Fiber,Bank transfer,Stay
+83.64,29,2556.1,Yes,Month-to-month,1,Fiber,Credit card,Stay
+74.69,22,1578.08,Yes,Month-to-month,3,DSL,Electronic check,LateChurn
+76.28,72,5514.6,No,One year,1,Fiber,Mailed check,Stay
+58.85,52,2904.76,Yes,Month-to-month,1,Fiber,Electronic check,Stay
+73.18,49,3503.73,Yes,Month-to-month,1,Fiber,Electronic check,Stay
+71.47,72,5300.78,Yes,One year,3,None,Bank transfer,Stay
+44.16,4,247.55,No,Month-to-month,3,Fiber,Bank transfer,Stay
+10.0,14,193.04,Yes,Month-to-month,2,Fiber,Electronic check,Stay
+75.56,40,3047.82,Yes,Month-to-month,3,DSL,Electronic check,Stay
+74.2,59,4362.16,Yes,Month-to-month,1,Fiber,Mailed check,Stay
+68.55,22,1449.58,Yes,Two year,2,DSL,Electronic check,Stay
+47.9,43,2095.89,Yes,Month-to-month,0,DSL,Bank transfer,Stay
+47.87,33,1629.46,No,Month-to-month,0,DSL,Electronic check,Stay
+26.86,34,722.49,No,Month-to-month,1,Fiber,Electronic check,Stay
+84.41,68,5640.65,Yes,Month-to-month,2,DSL,Bank transfer,Stay
+53.69,66,3577.58,Yes,Month-to-month,2,DSL,Bank transfer,Stay
+70.41,47,3225.06,Yes,Month-to-month,1,DSL,Electronic check,Stay
+48.98,40,1942.45,Yes,One year,2,Fiber,Electronic check,Stay
+12.93,38,630.72,No,Month-to-month,1,DSL,Electronic check,Stay
+69.55,40,2892.06,Yes,Two year,0,None,Mailed check,Stay
+77.2,15,1136.88,Yes,Month-to-month,1,Fiber,Bank transfer,LateChurn
+88.8,2,102.91,Yes,One year,0,None,Electronic check,Stay
+53.31,19,1096.86,Yes,Month-to-month,0,Fiber,Electronic check,Stay
+46.75,45,2244.74,Yes,Month-to-month,2,DSL,Credit card,Stay
+58.08,31,1740.93,Yes,Month-to-month,4,DSL,Electronic check,Stay
+36.61,56,2113.84,Yes,Month-to-month,1,Fiber,Credit card,Stay
+39.56,32,1213.99,No,One year,0,Fiber,Credit card,Stay
+66.33,42,2727.04,Yes,One year,1,DSL,Bank transfer,Stay
+51.07,41,2133.58,Yes,Two year,2,Fiber,Electronic check,Stay
+45.74,58,2690.78,Yes,Month-to-month,2,Fiber,Bank transfer,Stay
+62.27,49,3050.87,No,Month-to-month,2,None,Electronic check,Stay
+48.97,42,1996.16,Yes,Two year,1,Fiber,Electronic check,Stay
+98.58,49,4663.53,Yes,Month-to-month,4,Fiber,Bank transfer,Stay
+49.95,51,2781.62,No,Month-to-month,4,None,Electronic check,Stay
+83.14,2,170.38,No,One year,0,Fiber,Electronic check,EarlyChurn
+67.8,20,1415.13,Yes,Month-to-month,2,None,Bank transfer,Stay
+72.71,65,4858.13,Yes,Two year,2,Fiber,Bank transfer,Stay
+61.62,11,632.07,Yes,Month-to-month,2,DSL,Bank transfer,Stay
+52.53,16,822.1,Yes,One year,0,Fiber,Electronic check,Stay
+55.19,41,2224.08,Yes,Month-to-month,1,Fiber,Electronic check,LateChurn
+44.29,66,2758.65,Yes,Two year,1,DSL,Credit card,Stay
+61.85,53,3190.5,Yes,Month-to-month,2,DSL,Electronic check,Stay
+72.62,18,1338.28,Yes,One year,1,Fiber,Electronic check,LateChurn
+11.28,40,436.86,Yes,Month-to-month,0,DSL,Bank transfer,Stay
+32.3,50,1654.86,Yes,Two year,1,DSL,Credit card,Stay
+33.53,12,388.85,Yes,One year,2,Fiber,Bank transfer,Stay
+66.76,48,3273.94,No,One year,0,Fiber,Electronic check,Stay
+66.26,58,3813.15,Yes,Month-to-month,2,Fiber,Electronic check,Stay
+47.57,28,1333.82,No,One year,1,Fiber,Electronic check,Stay
+82.09,12,1095.22,Yes,One year,0,DSL,Credit card,Stay
+48.15,23,1102.68,Yes,Month-to-month,1,DSL,Credit card,Stay
+64.71,30,2111.89,No,Month-to-month,2,Fiber,Bank transfer,Stay
+69.33,4,160.53,Yes,One year,1,Fiber,Credit card,EarlyChurn
+52.05,62,3157.73,Yes,Month-to-month,2,Fiber,Bank transfer,Stay
+73.69,41,2986.35,Yes,One year,1,Fiber,Bank transfer,Stay
+48.29,14,664.15,Yes,Month-to-month,1,Fiber,Electronic check,LateChurn
+54.59,69,3912.95,Yes,Two year,0,DSL,Credit card,Stay
+56.92,22,1338.85,No,Month-to-month,0,DSL,Credit card,Stay
+68.53,72,4958.73,Yes,Month-to-month,0,None,Electronic check,Stay
+80.79,69,5598.34,No,Two year,1,Fiber,Credit card,Stay
+41.25,61,2413.27,Yes,Month-to-month,1,Fiber,Bank transfer,Stay
+30.06,36,1099.56,Yes,One year,1,DSL,Credit card,Stay
+66.86,68,4686.64,Yes,Month-to-month,0,Fiber,Electronic check,Stay
+17.16,19,269.63,Yes,Month-to-month,1,DSL,Electronic check,Stay
+55.82,55,3010.59,Yes,Month-to-month,0,DSL,Bank transfer,Stay
+65.34,0,11.13,Yes,Month-to-month,2,Fiber,Bank transfer,EarlyChurn
+23.34,66,1627.09,Yes,Two year,3,DSL,Electronic check,Stay
+39.78,37,1609.5,Yes,One year,0,Fiber,Bank transfer,Stay
+49.37,36,1887.14,Yes,One year,4,Fiber,Electronic check,LateChurn
+52.81,63,3292.94,Yes,One year,1,Fiber,Electronic check,Stay
+54.86,11,787.41,Yes,One year,1,Fiber,Electronic check,Stay
+62.12,18,1035.44,Yes,Month-to-month,0,Fiber,Credit card,LateChurn
+67.4,64,4262.13,Yes,One year,1,Fiber,Bank transfer,Stay
+26.47,44,1193.04,Yes,Month-to-month,1,None,Bank transfer,Stay
+77.4,12,843.66,Yes,Month-to-month,2,Fiber,Credit card,EarlyChurn
+49.77,3,200.87,Yes,Month-to-month,1,Fiber,Credit card,Stay
+47.43,2,240.2,No,Month-to-month,1,Fiber,Mailed check,Stay
+74.96,0,15.73,Yes,Month-to-month,4,DSL,Mailed check,Stay
+45.26,1,0.0,No,Month-to-month,1,Fiber,Credit card,EarlyChurn
+39.17,40,1561.93,Yes,One year,1,None,Credit card,Stay
+20.97,71,1529.96,Yes,Two year,4,Fiber,Electronic check,Stay
+77.64,8,628.99,Yes,Month-to-month,0,Fiber,Electronic check,EarlyChurn
+22.85,14,291.08,Yes,Month-to-month,1,None,Credit card,Stay
+31.27,71,2222.86,No,One year,0,DSL,Mailed check,Stay
+16.67,11,88.37,No,Month-to-month,3,None,Electronic check,EarlyChurn
+47.79,47,2254.83,No,One year,2,None,Credit card,Stay
+21.35,57,1198.31,Yes,Two year,0,Fiber,Credit card,Stay
+76.11,35,2615.69,Yes,Two year,4,Fiber,Credit card,Stay
+42.6,60,2713.87,Yes,Month-to-month,2,Fiber,Credit card,Stay
+33.97,32,1039.62,Yes,Month-to-month,3,DSL,Electronic check,Stay
+61.78,39,2488.51,Yes,Month-to-month,0,DSL,Mailed check,Stay
+35.6,7,304.79,Yes,Month-to-month,0,Fiber,Bank transfer,Stay
+52.73,25,1424.76,No,One year,0,Fiber,Bank transfer,Stay
+71.38,52,3496.98,Yes,Month-to-month,0,Fiber,Electronic check,Stay
+40.52,29,1159.62,Yes,Month-to-month,1,Fiber,Credit card,Stay
+48.32,70,3279.86,Yes,Month-to-month,0,DSL,Bank transfer,Stay
+41.67,70,2923.72,Yes,Month-to-month,0,DSL,Mailed check,Stay
+49.38,40,1987.19,Yes,One year,2,None,Bank transfer,Stay
+110.05,54,5894.67,No,Month-to-month,2,DSL,Electronic check,LateChurn
+16.62,41,837.07,No,Month-to-month,3,DSL,Electronic check,Stay
+71.44,52,3789.27,No,Month-to-month,0,Fiber,Bank transfer,Stay
+56.05,14,739.59,No,Month-to-month,0,DSL,Electronic check,Stay
+42.46,52,2403.7,No,Month-to-month,1,DSL,Electronic check,Stay
+73.31,14,982.41,Yes,Two year,1,DSL,Credit card,Stay
+77.52,32,2447.91,Yes,Month-to-month,1,Fiber,Credit card,Stay
+38.82,1,138.74,Yes,Month-to-month,0,DSL,Credit card,Stay
+53.43,1,0.0,No,Month-to-month,1,Fiber,Electronic check,EarlyChurn
+44.03,51,2252.26,Yes,One year,0,None,Bank transfer,Stay
+63.14,31,1974.33,Yes,Month-to-month,2,Fiber,Electronic check,LateChurn
+58.24,57,3443.39,Yes,One year,0,Fiber,Electronic check,Stay
+54.7,50,2624.58,Yes,One year,0,DSL,Electronic check,Stay
+62.77,44,2736.28,Yes,One year,0,Fiber,Credit card,Stay
+64.22,14,974.41,No,Month-to-month,0,Fiber,Bank transfer,Stay
+81.78,6,467.54,Yes,One year,1,DSL,Bank transfer,Stay
+39.51,8,316.02,Yes,Month-to-month,1,Fiber,Bank transfer,Stay
+53.85,6,378.77,Yes,One year,3,Fiber,Credit card,Stay
+99.1,20,1959.39,Yes,One year,3,DSL,Bank transfer,Stay
+43.56,24,1009.5,Yes,Month-to-month,3,None,Electronic check,Stay
+77.2,47,3549.48,Yes,Month-to-month,2,None,Electronic check,Stay
+37.42,49,1899.37,Yes,One year,4,Fiber,Electronic check,Stay
+68.12,40,2783.95,No,Month-to-month,0,DSL,Bank transfer,Stay
+51.91,59,3047.01,Yes,Two year,3,Fiber,Bank transfer,Stay
+62.42,50,3125.29,Yes,Month-to-month,1,DSL,Electronic check,Stay
+49.8,47,2248.02,Yes,Month-to-month,2,Fiber,Electronic check,Stay
+78.39,6,540.99,No,Month-to-month,2,Fiber,Credit card,EarlyChurn
+54.37,6,282.29,No,Month-to-month,1,DSL,Mailed check,EarlyChurn
+52.03,39,2046.64,Yes,One year,0,DSL,Bank transfer,Stay
+63.63,30,1946.84,Yes,Month-to-month,2,Fiber,Electronic check,Stay
+42.29,13,596.79,No,Month-to-month,1,None,Mailed check,Stay
+12.93,8,315.93,No,Month-to-month,1,None,Electronic check,EarlyChurn
+28.0,24,711.92,No,Month-to-month,1,DSL,Electronic check,Stay
+42.11,28,1051.23,Yes,Month-to-month,0,Fiber,Credit card,Stay
+85.99,9,797.95,Yes,Month-to-month,2,DSL,Mailed check,Stay
+96.09,65,6302.65,No,Month-to-month,0,Fiber,Electronic check,Stay
+30.83,51,1450.43,Yes,Two year,0,DSL,Electronic check,Stay
+57.97,60,3428.93,Yes,One year,3,Fiber,Electronic check,Stay
+42.8,68,2921.74,No,Two year,1,Fiber,Mailed check,Stay
+59.6,46,2787.46,Yes,One year,1,Fiber,Electronic check,Stay
+31.94,19,544.97,No,One year,0,Fiber,Bank transfer,Stay
+61.53,15,933.34,No,Two year,1,Fiber,Electronic check,Stay
+40.67,2,102.27,No,Month-to-month,1,None,Credit card,EarlyChurn
+33.59,7,311.09,No,Month-to-month,0,Fiber,Credit card,Stay
+43.22,13,671.46,No,Month-to-month,4,Fiber,Bank transfer,LateChurn
+18.75,61,1156.83,No,One year,5,Fiber,Electronic check,Stay
+67.19,32,2259.27,Yes,Month-to-month,3,DSL,Bank transfer,LateChurn
+39.6,36,1382.78,No,Month-to-month,1,Fiber,Electronic check,Stay
+81.98,64,5208.23,Yes,Month-to-month,0,Fiber,Bank transfer,Stay
+70.13,6,415.44,Yes,One year,4,DSL,Electronic check,Stay
+77.32,1,0.0,No,Month-to-month,0,DSL,Mailed check,Stay
+47.78,64,3041.91,Yes,Month-to-month,0,Fiber,Mailed check,Stay
+79.04,19,1520.74,Yes,Two year,1,Fiber,Mailed check,Stay
+78.95,39,3167.74,No,One year,1,Fiber,Mailed check,Stay
+48.06,46,2236.05,Yes,Month-to-month,0,DSL,Electronic check,Stay
+56.41,68,3883.1,Yes,One year,0,None,Credit card,Stay
+81.46,10,866.57,Yes,Month-to-month,1,None,Electronic check,Stay
+58.17,2,0.0,No,Month-to-month,2,DSL,Mailed check,Stay
+42.4,7,289.67,Yes,One year,3,DSL,Electronic check,Stay
+74.88,17,1346.17,No,Two year,2,Fiber,Electronic check,Stay
+77.19,56,4381.84,No,Month-to-month,1,DSL,Credit card,Stay
+39.12,24,1007.27,Yes,Month-to-month,1,Fiber,Electronic check,Stay
+63.29,63,3997.68,No,Month-to-month,1,DSL,Bank transfer,Stay
+55.69,8,492.18,Yes,Month-to-month,0,DSL,Mailed check,Stay
+75.77,5,358.31,No,One year,0,DSL,Electronic check,EarlyChurn
+41.88,13,356.36,Yes,Month-to-month,0,Fiber,Bank transfer,Stay
+79.25,45,3643.64,Yes,Month-to-month,2,DSL,Electronic check,LateChurn
+72.14,40,2956.41,Yes,Month-to-month,1,DSL,Electronic check,Stay
+48.51,11,455.97,No,Month-to-month,3,DSL,Credit card,EarlyChurn
+45.36,22,974.65,Yes,One year,3,Fiber,Credit card,Stay
+34.0,55,1799.11,Yes,One year,0,Fiber,Credit card,Stay
+81.09,34,2859.36,Yes,Two year,1,DSL,Credit card,Stay
+37.76,33,1165.54,Yes,Two year,3,DSL,Mailed check,Stay
+51.84,8,476.16,Yes,Month-to-month,1,DSL,Electronic check,Stay
+89.87,52,4610.04,Yes,One year,0,Fiber,Mailed check,Stay
+69.87,70,5031.6,Yes,Month-to-month,2,Fiber,Bank transfer,Stay
+61.02,5,367.34,No,One year,3,Fiber,Electronic check,EarlyChurn
+60.0,37,2236.35,Yes,One year,2,Fiber,Electronic check,Stay
+51.74,16,733.24,Yes,Month-to-month,0,DSL,Electronic check,LateChurn
+30.31,24,836.72,Yes,Month-to-month,1,DSL,Bank transfer,Stay
+65.87,11,728.78,Yes,Month-to-month,0,Fiber,Credit card,Stay
+34.85,37,1171.81,Yes,Month-to-month,1,DSL,Mailed check,Stay
+94.33,18,1706.68,No,Two year,0,Fiber,Electronic check,Stay
+25.93,49,1337.87,Yes,One year,1,Fiber,Electronic check,Stay
+50.17,20,1060.35,Yes,Month-to-month,2,DSL,Mailed check,Stay
+55.99,32,1841.3,Yes,Month-to-month,1,None,Credit card,Stay
+44.42,10,487.06,No,Month-to-month,0,DSL,Credit card,Stay
+56.03,39,2199.95,Yes,One year,0,Fiber,Electronic check,Stay
+68.0,66,4564.07,Yes,Month-to-month,0,Fiber,Electronic check,Stay
+81.91,37,2978.38,Yes,One year,0,Fiber,Mailed check,Stay
+58.25,27,1450.57,Yes,Month-to-month,1,Fiber,Electronic check,Stay
+55.45,48,2646.15,No,Month-to-month,0,Fiber,Mailed check,Stay
+62.25,41,2549.74,Yes,Two year,1,DSL,Bank transfer,Stay
+56.52,20,1044.9,Yes,One year,0,Fiber,Credit card,Stay
+42.1,29,1200.68,Yes,Month-to-month,2,DSL,Mailed check,Stay
+55.73,56,2968.39,No,Month-to-month,0,DSL,Credit card,Stay
+78.25,6,423.97,No,Month-to-month,2,Fiber,Credit card,Stay
+57.58,31,1848.12,Yes,Two year,0,Fiber,Electronic check,Stay
+55.69,70,3811.04,Yes,Month-to-month,1,Fiber,Credit card,Stay
+53.24,62,3268.03,Yes,Month-to-month,1,DSL,Electronic check,Stay
+66.1,61,4090.22,Yes,One year,2,Fiber,Credit card,Stay
+63.21,26,1760.28,Yes,Month-to-month,1,Fiber,Electronic check,Stay
+63.84,60,3870.81,Yes,Month-to-month,0,Fiber,Electronic check,LateChurn
+49.72,14,557.36,Yes,One year,1,Fiber,Credit card,Stay
+12.99,64,818.27,No,Month-to-month,2,DSL,Electronic check,Stay
+44.24,19,941.89,Yes,Month-to-month,0,DSL,Electronic check,Stay
+54.81,6,284.77,No,Month-to-month,1,None,Credit card,Stay
+38.91,6,279.9,Yes,Month-to-month,3,DSL,Mailed check,EarlyChurn
+67.8,56,3825.35,No,One year,1,Fiber,Bank transfer,Stay
+39.17,47,1698.7,Yes,Month-to-month,1,DSL,Electronic check,Stay
+15.25,57,821.48,No,One year,1,Fiber,Mailed check,Stay
+70.38,17,1119.56,No,Month-to-month,0,Fiber,Mailed check,LateChurn
+51.14,45,2291.74,Yes,Month-to-month,1,DSL,Bank transfer,Stay
+55.47,29,1661.23,Yes,Month-to-month,4,Fiber,Electronic check,Stay
+23.12,41,945.77,Yes,Two year,0,DSL,Mailed check,Stay
+48.82,21,1101.11,No,Month-to-month,0,DSL,Bank transfer,Stay
+52.65,66,3357.17,Yes,Month-to-month,0,DSL,Credit card,Stay
+56.58,18,944.72,Yes,One year,1,Fiber,Mailed check,Stay
+71.66,58,4151.16,Yes,One year,1,Fiber,Credit card,Stay
+43.73,67,3012.34,Yes,Month-to-month,3,Fiber,Electronic check,Stay
